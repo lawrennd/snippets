@@ -295,8 +295,8 @@ $$
 \code{# fit the Bernoulli with Laplace smoothing.
 for column in X_train:
     if column in Bernoulli:
-        Bernoulli[column]['theta_0'] = (X_train[column][~y_train].sum() + 1)/((~y_train).sum() + 2)
-        Bernoulli[column]['theta_1'] = (X_train[column][y_train].sum() + 1)/((y_train).sum() + 2)}
+        Bernoulli.loc['theta_0', column] = (X_train[column][~y_train].sum() + 1)/((~y_train).sum() + 2)
+        Bernoulli.loc['theta_1', column] = (X_train[column][y_train].sum() + 1)/((y_train).sum() + 2)}
 
 \notes{That places us in a position to write the prediction function.}
 
@@ -335,10 +335,10 @@ print("Total correct", total_correct, " out of ", len(y_test), "which is", float
 \code{confusion_matrix = pd.DataFrame(data=np.zeros((2,2)), 
                                 columns=['predicted no maternity', 'predicted maternity'],
                                 index =['actual no maternity','actual maternity'])
-confusion_matrix['predicted maternity']['actual maternity'] = (y_test & (p_y>0.5)).sum()
-confusion_matrix['predicted maternity']['actual no maternity'] = (~y_test & (p_y>0.5)).sum()
-confusion_matrix['predicted no maternity']['actual maternity'] = (y_test & ~(p_y>0.5)).sum()
-confusion_matrix['predicted no maternity']['actual no maternity'] = (~y_test & ~(p_y>0.5)).sum()
+confusion_matrix.loc['actual maternity', 'predicted maternity'] = (y_test & (p_y>0.5)).sum()
+confusion_matrix.loc['actual no maternity', 'predicted maternity'] = (~y_test & (p_y>0.5)).sum()
+confusion_matrix.loc['actual maternity', 'predicted no maternity'] = (y_test & ~(p_y>0.5)).sum()
+confusion_matrix.loc['actual no maternity', 'predicted no maternity'] = (~y_test & ~(p_y>0.5)).sum()
 confusion_matrix}
 
 \exercise{How can you improve your classification, are all the features equally valid? Are some features more helpful than others? What happens if you remove features that appear to be less helpful. How might you select such features?}
