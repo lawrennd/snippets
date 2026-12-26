@@ -58,13 +58,13 @@ lastseen = lastseen['LastSeen']
 
 review_count = pd.DataFrame(index=reviews.ID.unique(), columns=nipsy.review_date_range)
 for date in nipsy.review_date_range:
-    counts = nipsy.reviews_status(reviews, date, column='Quality').count(level='ID')
+    counts = nipsy.reviews_status(reviews, date, column='Quality').groupby(level='ID').count()
     review_count[date] = counts.fillna(0)
 review_count.fillna(0, inplace=True)    
 review_count = review_count.T
 for col in review_count.columns:
     if pd.notnull(lastseen[col]):
-        review_count[col][review_count.index>lastseen[col]] = np.NaN
+        review_count.loc[review_count.index>lastseen[col], col] = np.nan
         
 review_count = review_count.T}
 
@@ -228,7 +228,7 @@ on time, by about 100 words in a 2,400 word review.}
 \code{review_quality = pd.DataFrame(index=reviews.ID.unique(), columns=nipsy.review_date_range)
 for date in nipsy.review_date_range:
     qual = nipsy.reviews_status(reviews, date, column='Quality')
-    review_quality[date] = qual.sum(level='ID')/qual.count(level='ID') # There's a bug where mean doesn't work in Pandas 1.2.4??}
+    review_quality[date] = qual.groupby(level='ID').mean()}
 
 \code{original_pairs = pd.read_csv(os.path.join(nipsy.review_store, 'Duplicate_PaperID_Pairs.csv'), index_col='original')
 duplicate_pairs = pd.read_csv(os.path.join(nipsy.review_store, 'Duplicate_PaperID_Pairs.csv'), index_col='duplicate')}

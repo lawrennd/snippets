@@ -25,7 +25,7 @@ x = z.cumsum()+400}
 \plotcode{prices = pd.Series(x, index=days)
 hypothetical = prices.loc['21/5/2019':]
 real = prices.copy()
-real['21/5/2019':] = np.NaN}
+real['21/5/2019':] = np.nan}
 
 \setupplotcode{import mlai
 import mlai.plot as plot

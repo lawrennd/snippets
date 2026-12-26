@@ -42,13 +42,13 @@ y_test = y.iloc[test_indices]==True}
 
 \code{for column in X_train:
     if column in Gaussian:
-        Gaussian[column]['mu_0'] = X_train[column][~y_train].mean()
-        Gaussian[column]['mu_1'] = X_train[column][y_train].mean()
-        Gaussian[column]['sigma2_0'] = X_train[column][~y_train].var(ddof=0)
-        Gaussian[column]['sigma2_1'] = X_train[column][y_train].var(ddof=0)
+        Gaussian.loc['mu_0', column] = X_train[column][~y_train].mean()
+        Gaussian.loc['mu_1', column] = X_train[column][y_train].mean()
+        Gaussian.loc['sigma2_0', column] = X_train[column][~y_train].var(ddof=0)
+        Gaussian.loc['sigma2_1', column] = X_train[column][y_train].var(ddof=0)
     if column in Bernoulli:
-        Bernoulli[column]['theta_0'] = X_train[column][~y_train].sum()/(~y_train).sum()
-        Bernoulli[column]['theta_1'] = X_train[column][y_train].sum()/(y_train).sum()}
+        Bernoulli.loc['theta_0', column] = X_train[column][~y_train].sum()/(~y_train).sum()
+        Bernoulli.loc['theta_1', column] = X_train[column][y_train].sum()/(y_train).sum()}
 
 \notes{We can examine the nature of the distributions we've fitted to the model by looking at the entries in these data frames.}
 

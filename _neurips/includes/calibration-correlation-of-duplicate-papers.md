@@ -13,7 +13,7 @@ Firstly, we identify them by matching on title.}
 \code{filename = date + '_paper_list.xls'
 papers = cu.CMT_Papers_read(filename=filename)
 duplicate_list = []
-for ID, title in papers.papers.Title.iteritems():
+for ID, title in papers.papers.Title.items():
     if int(ID)>1779 and int(ID) != 1949:
         pair = list(papers.papers[papers.papers['Title'].str.contains(papers.papers.Title[ID].strip())].index)
         pair.sort(key=int)
