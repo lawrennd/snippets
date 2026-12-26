@@ -13,6 +13,7 @@ from mlai.deepgp_tutorial import posterior_sample
 from mlai.deepgp_tutorial import visualize
 from mlai.deepgp_tutorial import visualize_pinball
 
+import GPy
 import deepgp
 deepgp.DeepGP.initialize=initialize
 deepgp.DeepGP.staged_optimize=staged_optimize
