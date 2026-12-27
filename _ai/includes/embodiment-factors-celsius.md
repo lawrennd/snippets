@@ -12,7 +12,7 @@
 
 \newslide{Embodiment Factors}
 
-\figure{\include{_ai/includes/embodiment-factors-computer-human-table.html}}{Embodiment factors are the ratio between our ability to compute and our ability to communicate. Relative to the machine we are also locked in. In the table we represent embodiment as the length of time it would take to communicate one second's worth of computation. For computers it is a matter of minutes, but for a human, it is a matter of thousands of millions of years.}{embodiment-factors-table}
+\table{\include{_ai/includes/embodiment-factors-computer-human-table.md}}{Embodiment factors are the ratio between our ability to compute and our ability to communicate. Relative to the machine we are also locked in. In the table we represent embodiment as the length of time it would take to communicate one second's worth of computation. For computers it is a matter of minutes, but for a human, it is a matter of thousands of millions of years.}{embodiment-factors-table}
 
 \notes{I am using voice, sound, to communicate with you. Those communications propagate at about 300 metres per second. The speed of light is about $3\times 10^{8}$ metres per second --- a million times larger than 300. If I had stood here and given this lecture by sending light waves instead of speaking, I would have gone a million times faster, even using the same mode of communication.
 
