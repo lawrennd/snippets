@@ -1,7 +1,7 @@
 ---
 id: "2026-12-30_good-regulator-notes-brace"
 title: "Close the notes block in the Good Regulator overview"
-status: "In Progress"
+status: "Completed"
 priority: "High"
 created: "2026-12-30"
 last_updated: "2026-12-30"
@@ -42,3 +42,7 @@ Add the missing `}` after "if $M=N$." No change to the wording.
 ### 2026-12-30
 
 Task created. Brace added, and the Week 6 and Week 7 pages rebuilt and checked.
+
+### 2026-12-30 (Completed)
+
+Merged in lawrennd/snippets#111. The rebuilt Week 6 and Week 7 pages were published with mlatcl/iei#63.

@@ -1,7 +1,7 @@
 ---
 id: "2026-12-30_emphasis-dropped-words"
 title: "Use Markdown emphasis where \\emph{} drops words"
-status: "In Progress"
+status: "Completed"
 priority: "High"
 created: "2026-12-30"
 last_updated: "2026-12-30"
@@ -28,7 +28,7 @@ The HTML build drops `\emph{...}` together with the words inside it. Two snippet
 
 - [x] Both snippets use Markdown emphasis, with the wording unchanged
 - [x] The missing words appear in the lecture notes
-- [ ] The Week 2 and Week 8 pages in `iei` are rebuilt
+- [x] The Week 2 and Week 8 pages in `iei` are rebuilt
 
 ## Implementation Notes
 
@@ -39,3 +39,7 @@ Replace `\emph{word}` with `*word*`, as the rest of each file does.
 ### 2026-12-30
 
 Task created. Both snippets changed and checked in test builds of the `iei` Week 2 and Week 8 lectures.
+
+### 2026-12-30 (Completed)
+
+Merged in lawrennd/snippets#113. The Week 2 and Week 8 pages are rebuilt in mlatcl/iei#65.
