@@ -21,7 +21,7 @@ produces a poset of entropy levels, which embeds into $(\mathbb{R}_{\geq 0}, \le
 
 \notes{We can picture the structure as a ladder: each rung corresponds to an entropy level $S = c$, and multiple configurations sit at the same rung. Moving up the ladder means increasing entropy, more mixed, less structured. Moving down means decreasing entropy, more ordered, more pure.}
 
-\notes{This picture does not require us to know \emph{which} configuration the system is in at any rung, only \emph{how high} the system sits on the ladder. We can think of dynamics in the inaccessible game as being expressed as movement along this ladder.}
+\notes{This picture does not require us to know *which* configuration the system is in at any rung, only *how high* the system sits on the ladder. We can think of dynamics in the inaccessible game as being expressed as movement along this ladder.}
 
 \newslide{The Entropy Ladder}
 
