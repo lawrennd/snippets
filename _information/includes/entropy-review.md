@@ -54,9 +54,9 @@ I feel that this object is mathematically more fundamental than any notion of en
 
 But the dependence of entropy on the states of a distribution, or the probability across those states, also implies that there is a *choice* in terms of which states we consider. In classical mechanics we have states like position and velocity (or momentum). But quantum mechanics also leads to other properties of materials such as the *spin* of an electron. Choice of which variables you consider when computing e.g. the entropy of an electron, was referred to as the '"anthropomorphic" nature of entropy' by @Jaynes-gibbs65. He credits this remark originally to Eugene Wigner. One example that Jaynes gives is thermodynamic steam tables.}
 
-\notes{> If we work with a \emph{thermodynamic} system of \emph{n} degrees of freedom,
+\notes{> If we work with a *thermodynamic* system of *n* degrees of freedom,
 > the experimental entropy is a function $S_{0}(X_{1}\ldots X_{n})$ of
-> $n$ independent variables. But the \emph{physical} system has any
+> $n$ independent variables. But the *physical* system has any
 > number of additional degrees of freedom $X_{n + 1},\ X_{n + 2}$, etc.
 > We have to understand that these additional degrees of freedom are not
 > to be tampered with during the experiments on the $n$ degrees of
