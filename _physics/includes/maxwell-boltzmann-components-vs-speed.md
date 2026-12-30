@@ -42,7 +42,7 @@ $$
 
 \slidesincremental{
 * The $v^2$ is not an energy correction — it is geometry
-* Each component is the quadratic $E=mv_x^2/2$ whose expectation we split next
+* Each component is the quadratic $E=mv_x^2/2$ whose expectation we split
 }
 
 \endif
