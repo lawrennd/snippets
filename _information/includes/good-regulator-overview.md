@@ -7,7 +7,7 @@
 
 \notes{W. Ross Ashby was one of the founders of the field of cybernetics. Along with others such as Jack Good, Alan Turing, Horace Barlow and Donald MacKay he was a founder of the Ratio Club, a group of British cyberneticists.}
 
-\notes{One of his initial contributions was the law of requisite variety. It predates Shannon's entropy, but it can be viewed in entropic terms. The variety of a system is its number of distinct states. Simply put, the law highlights that a regulating system can only control as many elements in the regulated system as it has variety. Or if we have a regulator with $2^M$ distinct states and a reguland of $2^N$ distinct states, we can only control all those states if $M=N$. 
+\notes{One of his initial contributions was the law of requisite variety. It predates Shannon's entropy, but it can be viewed in entropic terms. The variety of a system is its number of distinct states. Simply put, the law highlights that a regulating system can only control as many elements in the regulated system as it has variety. Or if we have a regulator with $2^M$ distinct states and a reguland of $2^N$ distinct states, we can only control all those states if $M=N$.}
 
 \notes{Today we are looking at another of his important contributions, work with Roger Conant on the *good regulator theorem*. Our notation departs slightly from Conant and Ashby's they use $R$ instead of $A$ in teh below. We will consider a system with a disturbance $D$, system state $S$, action $A$, reguland $Z$.}
 
